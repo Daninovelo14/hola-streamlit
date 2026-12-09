@@ -1,0 +1,8 @@
+# Entorno virtual (cada quien lo crea en su computadora)
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+
+# Configuración local de Claude
+.claude/
